@@ -1,4 +1,4 @@
-¡Listo! Aquí tienes el archivo index.html completo otra vez (copia-pega, guárdalo como index.html y súbelo al hosting que elijas; después me avisas y te ayudo a conseguir el enlace):
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -192,6 +192,3 @@ render(catalogo);
 </script>
 </body>
 </html>
-
-Guarda el bloque anterior como index.html, súbelo al hosting que elijas (GitHub Pages, Netlify, etc.) y ¡ya tendrás tu enlace!
-Cuando lo hayas subido, dime la URL o pídeme ayuda para conseguirla.
